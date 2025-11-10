@@ -1,0 +1,42 @@
+body{
+	background-color: #fff;
+	color: #ccc;
+	font-family: verdana, arial, sans-serif;
+}
+
+header{
+	background-color: #002171;
+	color: #fff;
+	font-family: georgia, serif;
+}
+
+h1{
+	line-height: 200%;
+}
+
+nav{
+	font-weight: bold;
+	background-color: #bbdefb;
+}
+
+h2{
+	color: #1976d2;
+	font-family: georgia, serif:
+}
+
+dt{
+	color: #1976d2;
+	font-weight: bold;
+}
+
+.resort{
+	color: #1976d2;
+	font-size: 1.2em
+}
+
+footer{
+	font-size: 0.70m;
+	font-style: italic;
+	text-align: center;
+	
+}
